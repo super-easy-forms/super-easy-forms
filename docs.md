@@ -20,13 +20,13 @@ In the last couple of years the introduction of new cloud services for storage, 
 - **Local config files:** Allow you to easily monitor and update each of your forms
 - **Independent multi CLI:** A separate package ([super-easy-forms-cli](https://github.com/gkpty/super-easy-forms-cli)) with multiple commands that have several options and flags allowing you to create/update/delete any of the components of a form individually or all together.
 - [**CloudFormation**](https://aws.amazon.com/cloudformation/) **template:** Easily keep track of the multiple AWS resources for each one of your forms. You can also modify the templates directly to customize the resources in your form.
-- **Input sanitation:** Uses an AWS API Gateway Model and API validator to insure that the parameters supplied are the correct ones before the call even reaches the lambda function.
+- **Input sanitation:** Uses an AWS API Gateway Model and API validator to ensure that the parameters supplied are the correct ones before the call even reaches the lambda function.
 - **Support for all html input types:** Check [W3schools](https://www.w3schools.com/html/html_form_input_types.asp) for a list of all the valid html types
 - **Support for html select with options:** Add Select lists to your form and supply the options
 - **Support for required attributes:** Choose which fields in your form you want to make required
 - **Smart labels:** The parser will read your input fields and create labels for you by separating camel cased values and sepparating dashes/underscores and capitalizing first letters. E.g. first_name → First Name or  firstName → First Name
 - **Custom email message/subject** you can customize the email message and subject that gets sent when someone submits a form.
-- **Optional** [**reCAPTCHA**](https://developers.google.com/recaptcha/intro)**:** Add Google’s ReCaptcha v2 to your contact form to insure that requests are only coming in from a trusted source i.e. your website and that the users submitting it are indeed humans.
+- **Optional** [**reCAPTCHA**](https://developers.google.com/recaptcha/intro)**:** Add Google’s ReCaptcha v2 to your contact form to ensure that requests are only coming in from a trusted source i.e. your website and that the users submitting it are indeed humans.
 
 # Installation
 ## Pre-requisites
@@ -209,7 +209,7 @@ now when you run a command from the CLI make sure to add the —recaptcha flag o
 Please be aware that the captcha checkbox will not work unless the request is coming in from the domain you registered when requesting your key pair.
 
 # API Glossary
-1. **GetSubmissions(formName, callback):** Lists all of the responses recieved to stdout
+1. **GetSubmissions(formName, callback):** Lists all of the responses received to stdout
     1. **formName**: String: Required: the name of the form
     2. **returns** an array of JSON Objects
 2. **ExportSubmission(formName, format, callback):** Exports all of the responses saved by your form.   ****
@@ -266,7 +266,7 @@ Please be aware that the captcha checkbox will not work unless the request is co
     2. **options** = {"email":""}
         1. **email:** String: Required: the email you will use to send submissions
     2. **returns** true or false depending on wether or not you have verified your email
-13. **VerifySesEmail(email, callback):** Verifies a new provided email with AWS SES. After running this command youll recieve an email from AWS SES which you must confirm.
+13. **VerifySesEmail(email, callback):** Verifies a new provided email with AWS SES. After running this command youll receive an email from AWS SES which you must confirm.
     1. **email:** String: Required: the email you use to send submissions
     2. **returns** true or false
 14. **ValidateSesEmail(formName, email, callback)**: checks that the supplied email vas been verified with AWS
@@ -394,7 +394,7 @@ OPTIONS
   -m, --message=message        the email message body. you can use html and you can use <FormOutput> to include the
                                information from the form submission
 
-  -r, --recipients=recipients  Recipients that will recieve emails on your behalf.
+  -r, --recipients=recipients  Recipients that will receive emails on your behalf.
 
   -s, --subject                the subject of the email message
 ```
@@ -463,7 +463,7 @@ OPTIONS
   -m, --message=message        the email message body. you can use html and you can use <FormOutput> to include the
                                information from the form submission
 
-  -r, --recipients=recipients  Recipients that will recieve emails on your behalf.
+  -r, --recipients=recipients  Recipients that will receive emails on your behalf.
 
   -s, --subject                the subject of the email message
 
